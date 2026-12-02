@@ -13,7 +13,7 @@ interface HabitRepository {
     suspend fun updateHabit(habit: Habit)
     suspend fun deleteHabit(id: Long)
 
-    fun observeLogsForDate(data: LocalDate): Flow<List<HabitLog>>
+    fun observeLogsForDate(date: LocalDate): Flow<List<HabitLog>>
     suspend fun setHabitCompleted(habitId: Long, date: LocalDate, completed: Boolean)
 
     suspend fun getHabitLog(habitId: Long, date: LocalDate): HabitLog?
